@@ -1,6 +1,6 @@
 # FRC 6998 Scouting PASS — 離線優先的偵察記錄 App
 
-> 偵察資料鏈的前半段：隊友在看台上用它記錄每場比賽每台機器人的表現——**離線可用、多語介面、手繪路徑畫布**——資料壓縮成 QR Code，交給 [Scout Scanner](https://github.com/0908869905/frc-scout-scanner) 解碼彙整。2026 賽季（Magnolia 區域賽、世界賽）實戰使用。
+> 偵察資料鏈的前半段：隊友在看台上用它記錄每場比賽每台機器人的表現——**離線可用、多語介面、手繪路徑畫布**——資料壓縮成 QR Code，交給 [Scout Scanner](https://github.com/RickLee67/frc-scout-scanner) 解碼彙整。2026 賽季（Magnolia 區域賽、世界賽）實戰使用。
 
 | | |
 |---|---|
@@ -34,7 +34,7 @@ React 18 + TypeScript + Vite ── Tailwind CSS
 
 ## 一段歷史
 
-這個 repo 最早不是偵察 App：它的前身是一個 SAM＋ByteTrack 的比賽影片分析原型——也就是後來全國科展作品「[這球誰射的？](https://github.com/0908869905/scoring-analyzer)」的最初起點。commit 歷史保留了這段轉折。
+這個 repo 最早不是偵察 App：它的前身是一個 SAM＋ByteTrack 的比賽影片分析原型——也就是後來全國科展作品「[這球誰射的？](https://github.com/RickLee67/scoring-analyzer)」的最初起點。commit 歷史保留了這段轉折。
 
 ## 本機執行
 
@@ -48,4 +48,4 @@ npm install && npm run dev
 
 ## 相關專案
 
-[Scout Scanner（掃描、彙整、OPR）](https://github.com/0908869905/frc-scout-scanner) ・ [科展・電腦視覺計分](https://github.com/0908869905/scoring-analyzer) ・ [影像標註平台](https://github.com/0908869905/frc-train-review) ・ [報帳系統](https://github.com/0908869905/frc-expense-money) ・ [台灣手語影音辭典](https://github.com/0908869905/tsl-sign-dictionary) ・ [園遊會點餐系統](https://github.com/0908869905/ordering-system)
+[Scout Scanner（掃描、彙整、OPR）](https://github.com/RickLee67/frc-scout-scanner) ・ [科展・電腦視覺計分](https://github.com/RickLee67/scoring-analyzer) ・ [影像標註平台](https://github.com/RickLee67/frc-train-review) ・ [報帳系統](https://github.com/RickLee67/frc-expense-money) ・ [台灣手語影音辭典](https://github.com/RickLee67/tsl-sign-dictionary) ・ [園遊會點餐系統](https://github.com/RickLee67/ordering-system)

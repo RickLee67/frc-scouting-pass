@@ -4,7 +4,7 @@
 
 > **重要更新 (2026-01-23):** FRC Video Analyzer 已分離為獨立專案
 > - 新位置: `D:\frc-video-analyzer`
-> - GitHub: https://github.com/0908869905/frc-video-analyzer
+> - GitHub: https://github.com/RickLee67/frc-video-analyzer
 
 本專案 (Scouting PASS) 現為純人工 scouting 應用。
 
@@ -84,7 +84,7 @@
 
 ### 相關文件
 - 專案目錄: `D:\frc-video-analyzer`
-- GitHub: https://github.com/0908869905/frc-video-analyzer
+- GitHub: https://github.com/RickLee67/frc-video-analyzer
 - README: `D:\frc-video-analyzer\README.md`
 
 ---
@@ -101,7 +101,7 @@
 
 ### 部署連結
 - **Web App**: https://frc-ten.vercel.app
-- **GitHub**: https://github.com/0908869905/FRC
+- **GitHub**: https://github.com/RickLee67/frc-scouting-pass
 - **App Store Connect**: https://appstoreconnect.apple.com
 
 ### 參考連結

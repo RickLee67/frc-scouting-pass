@@ -403,7 +403,7 @@ RIFE 插幀 + Google Sheets 自動上傳整合 - 根據計劃 `abstract-orbiting
 #### Task 7.6: 初始化 Git 並推送到 GitHub
 - 建立 `.gitignore`
 - 初始化 Git repository
-- 建立 GitHub repo: `0908869905/frc-video-analyzer`
+- 建立 GitHub repo: `RickLee67/frc-video-analyzer`
 - 推送 3 個 commits
 
 #### Task 7.7: 清理原專案
@@ -436,7 +436,7 @@ D:\frc-video-analyzer\
 ```
 
 **GitHub Repository:**
-- URL: https://github.com/0908869905/frc-video-analyzer
+- URL: https://github.com/RickLee67/frc-video-analyzer
 - Commits: 3
 - Build: ✅ 成功 (166.51 KB)
 
@@ -458,7 +458,7 @@ D:\frc-video-analyzer\
 | 專案 | 位置 | GitHub | 狀態 |
 |------|------|--------|------|
 | Scouting PASS | `D:\frc-6998-scouting-pass` | (原有) | 人工 scouting 網頁 |
-| Video Analyzer | `D:\frc-video-analyzer` | `0908869905/frc-video-analyzer` | 影片自動分析系統 |
+| Video Analyzer | `D:\frc-video-analyzer` | `RickLee67/frc-video-analyzer` | 影片自動分析系統 |
 
 ---
 
@@ -610,7 +610,7 @@ Auto Path Drawing 功能開發 - 在 Auton 頁籤添加場地圖路徑繪製功�
 
 **部署網址:**
 - 主網址: https://frc-ten.vercel.app
-- Production: https://frc-eedsmjoit-0908869905s-projects.vercel.app
+- Production: https://frc-eedsmjoit-[team].vercel.app
 
 ---
 
@@ -664,8 +664,8 @@ Auto Path Drawing 功能開發 - 在 Auton 頁籤添加場地圖路徑繪製功�
 
 ### 步驟 1: 下載專案
 ```bash
-git clone https://github.com/0908869905/FRC.git
-cd FRC
+git clone https://github.com/RickLee67/frc-scouting-pass.git
+cd frc-scouting-pass
 npm install
 npm run build
 ```
@@ -750,8 +750,8 @@ cd D:\frc-6998-scouting-pass\FRC && npm run dev
 
 ### Mac (iOS 打包)
 ```bash
-git clone https://github.com/0908869905/FRC.git
-cd FRC
+git clone https://github.com/RickLee67/frc-scouting-pass.git
+cd frc-scouting-pass
 npm install && npm run build
 npx cap add ios && npx cap sync
 npx cap open ios
@@ -760,7 +760,7 @@ npx cap open ios
 ---
 
 ## 相關連結
-- GitHub: https://github.com/0908869905/FRC
+- GitHub: https://github.com/RickLee67/frc-scouting-pass
 - Vercel: https://frc-ten.vercel.app
 - App Store Connect: https://appstoreconnect.apple.com
 

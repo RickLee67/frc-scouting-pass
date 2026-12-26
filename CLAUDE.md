@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 FRC 6998 Scouting PASS - A React TypeScript scouting application for FIRST Robotics Competition Team 6998 (2026 REBUILT season).
 
 - **Web App**: https://frc-ten.vercel.app
-- **GitHub**: https://github.com/0908869905/FRC
+- **GitHub**: https://github.com/RickLee67/frc-scouting-pass
 - **App ID**: `com.frc6998.scouting` (iOS)
 
 ## Tech Stack
